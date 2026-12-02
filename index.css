@@ -8,53 +8,55 @@ body {
     text-align: center;
     color: white;
     text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
     display: flex;
     flex-direction: column;
     justify-content: start;
     align-items: center;
-    min-height: 100vh;
-    margin: 0;
 }
 
 h1 {
-    font-size: 36px;
+    font-size: 70px;
     margin-top: 10px;
     margin-bottom: 10px;
 }
 
 #count-el {
-    font-size: 64px;
+    font-size: 100px;
     color: #EDBB00;
 }
 
 h2 {
-    font-size: 24px;
+    font-size: 60px;
     margin-top: 20px;
-    margin-bottom: 20px;
+    margin-top: 150px;
 }
 
-button {
-    border: none;
-    padding-top: 12px;
-    padding-bottom: 12px;
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    width: 220px;
-    margin-bottom: 10px;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: opacity 0.2s;
-}
-
-button:hover {
-    opacity: 0.9;
+button{
+  background-image: url("Barca logo.png");
+  border: none;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  width: 220px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  padding: 20px 30px;
 }
 
 #increment-btn {
-    background: #A50044;
+  background-color: #A50044;
+  
 }
 
 #save-btn {
-    background: #004D98;
+  background-color: #004D98;
 }
+
